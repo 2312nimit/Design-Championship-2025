@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="./output.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <style>
+        @keyframes slideUp {
+            from { opacity: 0; transform: translateY(25px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .animate-slideUp { animation: slideUp 0.6s ease-out; }
+        .animate-delay-1 { animation-delay: 0.1s; }
+        .animate-delay-2 { animation-delay: 0.2s; }
+        .animate-delay-3 { animation-delay: 0.3s; }
+        
+        .feature-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        }
+
+        .stat-counter {
+            transition: all 0.5s ease;
+        }
+        
+        .stat-counter:hover {
+            transform: scale(1.05);
+            color: #4f46e5;
+        }
+    </style>
+    <title>Platform Features - Kidpreneur</title>
+</head>
+
+<body class="bg-gradient-to-br from-blue-200 via-white to-purple-200 min-h-screen">
+
+    <div id="scrollBar" class="fixed top-0 left-0 h-1 bg-indigo-600 z-50 transition-all duration-300"></div>
+
+    <!-- Glassy Navbar -->
+    <nav id="navbar" class="fixed top-0 left-0 w-full bg-white/30 backdrop-blur-lg rounded-b-2xl shadow-lg z-50 flex justify-center" role="navigation" aria-label="Main navigation">
+        <div id="navbar-inner" class="flex justify-between items-center gap-8 px-8 py-4 max-w-7xl w-full transition-all duration-500 overflow-visible">
+            <div class="text-3xl font-bold text-gray-900 drop-shadow flex items-center">
+                <i class="fas fa-lightbulb text-yellow-500 mr-2" aria-hidden="true"></i>
+                <span class="bg-clip-text text-transparent bg-gradient-to-r from-indigo-600 to-purple-600">Kidpreneur</span>
+            </div>
+            <ul class="hidden md:flex gap-8 text-xl font-medium text-gray-900 p-4" role="menubar">
+                <li role="none"><a href="Index.html" class="hover:text-indigo-600 transition" role="menuitem">Home</a></li>
+                <li role="none"><a href="Index.html#ideas" class="hover:text-indigo-600 transition" role="menuitem">Explore Ideas</a></li>
+                <li role="none"><a href="submit.html" class="hover:text-indigo-600 transition" role="menuitem">Submit Idea</a></li>
+                <li role="none"><a href="features.html" class="hover:text-indigo-600 transition" role="menuitem">Features</a></li>
+            </ul>
+            <div class="md:hidden">
+                <button id="mobile-menu-button" class="text-gray-900 hover:text-indigo-600 transition" aria-label="Toggle mobile menu" aria-expanded="false" aria-controls="mobile-menu">
+                    <i class="fas fa-bars text-2xl" aria-hidden="true"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="fixed top-0 left-0 w-full h-0 bg-white/95 backdrop-blur-lg z-40 overflow-hidden transition-all duration-300 flex flex-col items-center justify-center" role="dialog" aria-modal="true" aria-hidden="true">
+        <ul class="flex flex-col gap-8 text-2xl font-medium text-gray-900 text-center" role="menu">
+            <li role="none"><a href="Index.html" class="hover:text-indigo-600 transition" role="menuitem">Home</a></li>
+            <li role="none"><a href="Index.html#ideas" class="hover:text-indigo-600 transition" role="menuitem">Explore Ideas</a></li>
+            <li role="none"><a href="submit.html" class="hover:text-indigo-600 transition" role="menuitem">Submit Idea</a></li>
+            <li role="none"><a href="features.html" class="hover:text-indigo-600 transition" role="menuitem">Features</a></li>
+        </ul>
+        <button id="close-menu" class="absolute top-8 right-8 text-gray-900 hover:text-indigo-600 transition" aria-label="Close mobile menu">
+            <i class="fas fa-times text-3xl" aria-hidden="true"></i>
+        </button>
+    </div>
+
+    <!-- Page Header -->
+    <section class="pt-32 pb-16 px-4 bg-gradient-to-r from-indigo-600 to-purple-600">
+        <div class="max-w-7xl mx-auto text-center">
+            <h1 class="text-4xl md:text-5xl font-bold text-white mb-4 animate-slideUp">Platform Features</h1>
+            <p class="text-xl text-white/90 max-w-3xl mx-auto animate-slideUp animate-delay-1">Discover how Kidpreneur empowers young entrepreneurs to showcase their ideas and connect with a community of innovators.</p>
+        </div>
+    </section>
+
+    <!-- Section 1: Idea Showcase -->
+    <section class="py-16 px-4 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Idea Showcase Platform</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Present your innovative concepts to the world with our comprehensive idea showcase tools.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="feature-card bg-gradient-to-br from-blue-50 to-indigo-50 p-8 rounded-2xl shadow-lg">
+                    <div class="text-indigo-600 text-4xl mb-4">
+                        <i class="fas fa-lightbulb" aria-hidden="true"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">Visual Presentation</h3>
+                    <p class="text-gray-600">Create visually appealing idea cards with images, descriptions, and key features to capture attention.</p>
+                </div>
+                
+                <div class="feature-card bg-gradient-to-br from-purple-50 to-pink-50 p-8 rounded-2xl shadow-lg">
+                    <div class="text-purple-600 text-4xl mb-4">
+                        <i class="fas fa-tags" aria-hidden="true"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">Category Tagging</h3>
+                    <p class="text-gray-600">Organize ideas with relevant tags to help users find concepts in specific industries or interest areas.</p>
+                </div>
+                
+                <div class="feature-card bg-gradient-to-br from-green-50 to-teal-50 p-8 rounded-2xl shadow-lg">
+                    <div class="text-green-600 text-4xl mb-4">
+                        <i class="fas fa-chart-line" aria-hidden="true"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">Engagement Metrics</h3>
+                    <p class="text-gray-600">Track likes, comments, and views to measure the impact and popularity of your entrepreneurial ideas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: Community Engagement -->
+    <section class="py-16 px-4 bg-gradient-to-br from-indigo-50 to-purple-50">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Community Engagement</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Connect with fellow student entrepreneurs and build a supportive network for your startup journey.</p>
+            </div>
+            
+            <div class="flex flex-col md:flex-row items-center justify-between gap-8">
+                <div class="md:w-1/2">
+                    <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80" 
+                         alt="Students collaborating" 
+                         class="rounded-2xl shadow-xl w-full h-auto object-cover" 
+                         loading="lazy">
+                </div>
+                
+                <div class="md:w-1/2 space-y-6">
+                    <div class="bg-white p-6 rounded-xl shadow-lg">
+                        <div class="flex items-start">
+                            <div class="bg-indigo-100 p-3 rounded-full text-indigo-600 mr-4">
+                                <i class="fas fa-comments text-xl" aria-hidden="true"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-gray-900 mb-2">Interactive Comments</h3>
+                                <p class="text-gray-600">Engage in meaningful discussions about ideas, provide feedback, and ask questions to idea creators.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white p-6 rounded-xl shadow-lg">
+                        <div class="flex items-start">
+                            <div class="bg-purple-100 p-3 rounded-full text-purple-600 mr-4">
+                                <i class="fas fa-heart text-xl" aria-hidden="true"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-gray-900 mb-2">Appreciation System</h3>
+                                <p class="text-gray-600">Show support for innovative ideas through likes and save your favorites for future reference.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white p-6 rounded-xl shadow-lg">
+                        <div class="flex items-start">
+                            <div class="bg-green-100 p-3 rounded-full text-green-600 mr-4">
+                                <i class="fas fa-users text-xl" aria-hidden="true"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-gray-900 mb-2">Peer Networking</h3>
+                                <p class="text-gray-600">Connect with like-minded students across different schools and universities to form potential partnerships.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Innovation Analytics -->
+    <section class="py-16 px-4 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Innovation Analytics</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Gain insights into entrepreneurial trends and measure the impact of your ideas.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+                <div class="bg-gradient-to-br from-indigo-50 to-blue-50 p-8 rounded-2xl shadow-lg text-center">
+                    <div class="stat-counter text-4xl md:text-5xl font-bold text-indigo-600 mb-2">500+</div>
+                    <p class="text-gray-600 font-medium">Student Ideas</p>
+                </div>
+                
+                <div class="bg-gradient-to-br from-purple-50 to-pink-50 p-8 rounded-2xl shadow-lg text-center">
+                    <div class="stat-counter text-4xl md:text-5xl font-bold text-purple-600 mb-2">50+</div>
+                    <p class="text-gray-600 font-medium">Schools & Universities</p>
+                </div>
+                
+                <div class="bg-gradient-to-br from-green-50 to-teal-50 p-8 rounded-2xl shadow-lg text-center">
+                    <div class="stat-counter text-4xl md:text-5xl font-bold text-green-600 mb-2">12K+</div>
+                    <p class="text-gray-600 font-medium">Community Interactions</p>
+                </div>
+                
+                <div class="bg-gradient-to-br from-yellow-50 to-amber-50 p-8 rounded-2xl shadow-lg text-center">
+                    <div class="stat-counter text-4xl md:text-5xl font-bold text-yellow-600 mb-2">25+</div>
+                    <p class="text-gray-600 font-medium">Industry Categories</p>
+                </div>
+            </div>
+            
+            <div class="bg-gradient-to-br from-gray-50 to-blue-50 p-8 rounded-2xl shadow-lg">
+                <h3 class="text-2xl font-bold text-gray-900 mb-4">Trending Innovation Categories</h3>
+                
+                <div class="space-y-4">
+                    <div>
+                        <div class="flex justify-between mb-1">
+                            <span class="text-gray-700 font-medium">Technology</span>
+                            <span class="text-indigo-600 font-medium">35%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-2.5">
+                            <div class="bg-indigo-600 h-2.5 rounded-full" style="width: 35%"></div>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <div class="flex justify-between mb-1">
+                            <span class="text-gray-700 font-medium">Sustainability</span>
+                            <span class="text-green-600 font-medium">28%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-2.5">
+                            <div class="bg-green-600 h-2.5 rounded-full" style="width: 28%"></div>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <div class="flex justify-between mb-1">
+                            <span class="text-gray-700 font-medium">Education</span>
+                            <span class="text-purple-600 font-medium">22%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-2.5">
+                            <div class="bg-purple-600 h-2.5 rounded-full" style="width: 22%"></div>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <div class="flex justify-between mb-1">
+                            <span class="text-gray-700 font-medium">Health & Wellness</span>
+                            <span class="text-pink-600 font-medium">15%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-2.5">
+                            <div class="bg-pink-600 h-2.5 rounded-full" style="width: 15%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="py-16 px-4 bg-gradient-to-r from-indigo-600 to-purple-600">
+        <div class="max-w-7xl mx-auto text-center">
+            <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Ready to Showcase Your Innovation?</h2>
+            <p class="text-xl text-white/90 max-w-3xl mx-auto mb-8">Join our community of young entrepreneurs and start sharing your ideas today.</p>
+            
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="submit.html" class="px-8 py-3 bg-white text-indigo-600 rounded-full font-bold hover:bg-indigo-100 transition shadow-lg">
+                    Submit Your Idea
+                </a>
+                <a href="Index.html#ideas" class="px-8 py-3 bg-indigo-700 text-white rounded-full font-bold hover:bg-indigo-800 transition shadow-lg">
+                    Explore Ideas
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12 px-4">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-8">
+            <!-- About Column -->
+            <div class="space-y-4">
+                <h3 class="text-2xl font-bold flex items-center">
+                    <i class="fas fa-lightbulb text-yellow-500 mr-2" aria-hidden="true"></i>
+                    <span class="bg-clip-text text-transparent bg-gradient-to-r from-indigo-400 to-purple-400">Kidpreneur</span>
+                </h3>
+                <p class="text-gray-400">A platform for student entrepreneurs to showcase their innovative startup ideas and connect with a community of like-minded innovators.</p>
+            </div>
+            
+            <!-- Quick Links -->
+            <div class="space-y-4">
+                <h3 class="text-xl font-bold">Quick Links</h3>
+                <ul class="space-y-2">
+                    <li><a href="Index.html" class="text-gray-400 hover:text-white transition">Home</a></li>
+                    <li><a href="Index.html#ideas" class="text-gray-400 hover:text-white transition">Explore Ideas</a></li>
+                    <li><a href="submit.html" class="text-gray-400 hover:text-white transition">Submit Idea</a></li>
+                    <li><a href="features.html" class="text-gray-400 hover:text-white transition">Features</a></li>
+                </ul>
+            </div>
+            
+            <!-- Categories -->
+            <div class="space-y-4">
+                <h3 class="text-xl font-bold">Categories</h3>
+                <ul class="space-y-2">
+                    <li><a href="#" class="text-gray-400 hover:text-white transition">Technology</a></li>
+                    <li><a href="#" class="text-gray-400 hover:text-white transition">Education</a></li>
+                    <li><a href="#" class="text-gray-400 hover:text-white transition">Sustainability</a></li>
+                    <li><a href="#" class="text-gray-400 hover:text-white transition">Health & Wellness</a></li>
+                </ul>
+            </div>
+            
+            <!-- Contact -->
+            <div class="space-y-4">
+                <h3 class="text-xl font-bold">Contact</h3>
+                <ul class="space-y-2">
+                    <li class="flex items-center">
+                        <i class="fas fa-envelope text-indigo-400 mr-2" aria-hidden="true"></i>
+                        <a href="mailto:info@kidpreneur.edu" class="text-gray-400 hover:text-white transition">info@kidpreneur.edu</a>
+                    </li>
+                    <li class="flex items-center">
+                        <i class="fas fa-phone text-indigo-400 mr-2" aria-hidden="true"></i>
+                        <span class="text-gray-400">(123) 456-7890</span>
+                    </li>
+                </ul>
+                <div class="flex space-x-4 pt-2">
+                    <a href="#" class="text-gray-400 hover:text-white transition" aria-label="Twitter">
+                        <i class="fab fa-twitter text-xl" aria-hidden="true"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition" aria-label="Instagram">
+                        <i class="fab fa-instagram text-xl" aria-hidden="true"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin text-xl" aria-hidden="true"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="max-w-7xl mx-auto pt-8 mt-8 border-t border-gray-800 text-center text-gray-500">
+            <p>&copy; 2023 Kidpreneur. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
